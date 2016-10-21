@@ -1,10 +1,6 @@
 _Instructions originally contributed by Christian Holm Christensen, thank you!_
 
-You can get the sources for the app at
-
-> hg clone https://code.google.com/p/hackerskeyboard/
-
-(Mercurial repository).
+You can get the sources for the app from Github as usual.
 
 ## Developing using Android Studio ##
 
