@@ -1,14 +1,23 @@
-
-
 # Release Notes #
 
-This page summarizes the changes between the Hacker's Keyboard releases on
-Android Market. For non-Market pre-release versions, see the
-[Downloads](http://code.google.com/p/hackerskeyboard/downloads/list) page. The
-code-level change descriptions are available in the
-[Source](http://code.google.com/p/hackerskeyboard/source/list) area.
+This page summarizes the changes between the Hacker's Keyboard releases on the Play Store.
 
-If you notice problems or regressions in a Market release, please contact me directly by email or file a bug. I don't get notified for problems reported in Market reviews, and I can't contact the comment author or respond to them, which is especially frustrating for cases where a simple configuration change would fix things.
+Code-level change descriptions are available in the
+[GitHub commit history](https://github.com/klausw/hackerskeyboard/commits/master).
+
+If you notice problems or regressions in a Play Store release, please contact me directly by email or file a bug. I don't get notified for problems reported in Play Store reviews, and I can't contact the comment author or respond to them, which is especially frustrating for cases where a simple configuration change would fix things.
+
+## Version 1.39.1 (alpha testing) ##
+
+* Add Ctrl-A behavior options, default is to require Ctrl-Alt-A for "select all"
+* The experimental 5-row compact US-QWERTY layout is now always available as an option in the "Keyboard mode, portrait/landscape" selectors. It is no longer necessary to unhide this option first.
+* New layouts:
+  * English en-CX "carpalx" contributed by @rypervenche
+  * German de-NE "Neo2" contributed by @fahrstuhl
+  * Lithuanian contributed by mgedmin
+  * Bulgarian "standard" contributed by Biser Milanov, the original Bulgarian layout is now available as "phonetic"
+* Updates to compose key functionality contributed by @dsalt
+* Fix optional persistent notification, contributed by @yassine987
 
 ## Version 1.37 ##
 
