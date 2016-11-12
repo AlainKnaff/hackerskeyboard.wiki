@@ -6,7 +6,7 @@ This page is intended for users who have encountered a crash bug that I can't re
 
 If you want to help fix the bug and are willing to dig up the system logs, you can try the following methods:
 
-~~**Option 1:** Use third-party Android applications such as the free [aLogcat](https://market.android.com/details?id=org.jtb.alogcat) tool to save and copy logs from your phone.~~ Edit: This no longer works on most Android versions, new security restrictions keep the tool from seeing logs from other applications.
+~~**Option 1:** Use third-party Android applications such as the free [aLogcat](https://market.android.com/details?id=org.jtb.alogcat) tool to save and copy logs from your phone.~~ *Edit: aLogcat and similar tools no longer works on most Android versions, new security restrictions prevent it from seeing logs from other applications.*
 
 **Option 2:** You can create a bugreport on the phone:
   * Turn on USB debugging temporarily (you don't need to actually connect anything to the USB port, this just enables bugreports): _Home_ > _Settings_ > _Applications_ > _Development_ > _USB debugging_
