@@ -185,7 +185,7 @@ The information in this section is no longer applicable for current versions of 
 Current Play Store releases (>= 1.37) no longer use these permissions.
 
 Obsolete text following:
-> The permissions requested by the application are those needed by the underlying Gingerbread keyboard, see the [https://android.googlesource.com/platform/packages/inputmethods/LatinIME/+/979f8690967ff5409fe18f5085858ccdb8e0ccf1/java/AndroidManifest.xml](AndroidManifest.xml) file from the original AOSP source code.
+> The permissions requested by the application are those needed by the underlying Gingerbread keyboard, see the [AndroidManifest.xml](https://android.googlesource.com/platform/packages/inputmethods/LatinIME/+/979f8690967ff5409fe18f5085858ccdb8e0ccf1/java/AndroidManifest.xml) file from the original AOSP source code.
 
 > It uses the contacts information for completion of names and email addresses, and audio recording for the voice input feature.
 
