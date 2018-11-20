@@ -14,7 +14,7 @@ In case you're curious about the technical details related to showing this secur
 
 ## Where's the source code? ##
 
-See "Source" link above: https://github.com/klausw/hackerskeyboard/
+See "Source" link above: https://github.com/klausw/hackerskeyboard/blob/master/
 
 See BuildingFromSource for instructions how to build it yourself.
 
@@ -103,7 +103,7 @@ If this isn't working for you as described here, please let me know.
 
 ## "Touch to correct words" inserts the correction instead of replacing ##
 
-See [issue 17](https://code.google.com/p/hackerskeyboard/issues/detail?id=17), this feature depends on [operating system support](http://developer.android.com/reference/android/view/inputmethod/InputConnection.html#setComposingRegion(int,%20int)) that's only available starting with Gingerbread (v2.3). In the meantime I recommend disabling the option in the keyboard settings if it's not working correctly.
+See [issue 17](https://github.com/klausw/hackerskeyboard/issues/17), this feature depends on [operating system support](http://developer.android.com/reference/android/view/inputmethod/InputConnection.html#setComposingRegion(int,%20int)) that's only available starting with Gingerbread (v2.3). In the meantime I recommend disabling the option in the keyboard settings if it's not working correctly.
 
 ## It doesn't work right after upgrading ##
 
@@ -125,7 +125,7 @@ Recent Android versions (starting from Honeycomb / 3.0) do include support for t
 
 Support for the extra keys varies by application. The keyboard just sends key events, and the application receiving the key events is responsible for acting on them, and typically applications ignore unknown or unexpected key events, or (in unfortunate cases) misinterpret the keystrokes to launch menu shortcuts or similar.
 
-If possible, try attaching a USB or Bluetooth keyboard to your Android device to see if the corresponding keys work with a real hardware keyboard. If that also doesn't work, it'll most likely require a change to the application before a soft keyboard such as this one can support them. If it works with a real keyboard but not with the Hacker's Keyboard application, please [file a bug](http://code.google.com/p/hackerskeyboard/issues/list).
+If possible, try attaching a USB or Bluetooth keyboard to your Android device to see if the corresponding keys work with a real hardware keyboard. If that also doesn't work, it'll most likely require a change to the application before a soft keyboard such as this one can support them. If it works with a real keyboard but not with the Hacker's Keyboard application, please [file a bug](https://github.com/klausw/hackerskeyboard/issues).
 
 Developers: see KeyboardSupportInApplications for more information.
 
@@ -133,7 +133,7 @@ Developers: see KeyboardSupportInApplications for more information.
 
 You can send a crash report through the Android crash reporting tool, this will give me some basic anonymized data about the crash location and an indication how often a problem occurs, but isn't always sufficient to figure out what's going on. If possible, please include details how to reproduce it, and information about your phone and Android version, those aren't included in the automatic report. If you want me to respond, please make sure to include your email address in the text.
 
-It's easiest for me to handle if you [file a bug](http://code.google.com/p/hackerskeyboard/issues/list), that helps avoid losing track of things and lets me easily send progress updates. You can also just send me email if you don't want to use the issue tracker.
+It's easiest for me to handle if you [file a bug](https://github.com/klausw/hackerskeyboard/issues), that helps avoid losing track of things and lets me easily send progress updates. You can also just send me email if you don't want to use the issue tracker.
 
 For crashes and similar issues, I'll most likely need system log information to figure out what's going on if I can't reproduce the bug.
 See HowToAccessSystemLogData for more information how to get this data from your phone.
@@ -189,14 +189,14 @@ Obsolete text following:
 
 > It uses the contacts information for completion of names and email addresses, and audio recording for the voice input feature.
 
-> I'm considering making a minimal-permissions version with this code disabled if there's sufficient demand, see http://code.google.com/p/hackerskeyboard/issues/detail?id=2 for more details.
+> I'm considering making a minimal-permissions version with this code disabled if there's sufficient demand, see https://github.com/klausw/hackerskeyboard/issues/2 for more details.
 
 ## Why does it ask for "call log" permission? ##
 
 Current versions (1.37) should no longer be showing this spurious permission request.
 
 Obsolete text following:
-> This is a temporary side effect of a recent change in Android permissions that appears on 4.1 (Jellybean) devices. I'll need to build and publish a new version to fix this, if you want this earlier you can download one of the release candidates from https://code.google.com/p/hackerskeyboard/downloads/list which includes a fix for this.
+> This is a temporary side effect of a recent change in Android permissions that appears on 4.1 (Jellybean) devices. I'll need to build and publish a new version to fix this, if you want this earlier you can download one of the release candidates from https://github.com/klausw/hackerskeyboard/releases which includes a fix for this.
 
 > The application is not actively asking for the READ\_CALL\_LOG permission. The equivalent rights were granted automatically on older Android versions when asking for READ\_CONTACTS, and recent versions split this up into two separate permissions. To avoid breaking backwards compatibility, apps requesting READ\_CONTACTS are automatically treated as also asking for READ\_CALL\_LOG unless they explicitly declare that they are aware of this distinction by setting the API level. I'll need to rebuild it with a current SDK to remove this permission, thanks for pointing that out.
 

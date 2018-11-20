@@ -60,5 +60,4 @@ Perhaps you want to add the file _.gitignore_ in your check-out directory with c
 
 so that you do not get 'funny' output from 'git status' or the like
 
-
 Happy coding.
