@@ -168,6 +168,12 @@ For other languages, AddingNewLayouts wiki page has more details.
 
 # Specific application notes #
 
+## Entering GTA cheat codes ###
+
+Try activating the "Use persistent notification" option, then you can activate the keyboard by tapping that notification and send keystrokes to the active application. It's entirely up to the application if it does anything with those key events or not.
+
+(In case you're wondering why this FAQ entry is here, it's because I got a bunch of mysterious 1-star reviews complaining that it doesn't work for GTA cheat codes. Presumably this was due to [this Reddit post](https://www.reddit.com/r/AndroidGaming/comments/53wswt/gta_cheats_vice_city_using_hackers_keyboard/) or similar articles.)
+
 ## ConnectBot doesn't work in landscape mode ##
 
 The ConnectBot application disables landscape mode by default on phones. Go to its main menu settings and set "Rotation mode" to "Automatic" to enable it.
