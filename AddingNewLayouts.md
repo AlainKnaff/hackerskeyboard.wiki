@@ -1,6 +1,6 @@
 # Adding new keyboard layouts #
 
-_**Warning:** I'm currently in the middle of a refactoring that will replace the current complex XML layout definitions with simple text files. If you're thinking about starting work on a layout based on the instructions below, you may want to wait for the new system - see [issue 13](https://github.com/klausw/hackerskeyboard/issues/13)._
+_**Warning:** The old issue #13 discusses plans to replace the current keyboard layout files with a new system. At this point I think this change is unlikely to happen, and if it did there would need to be an automated migration path to the new system. So for now the XML files are still the official way to add or modify layouts.
 
 It's very difficult for me to create and test keyboard layouts for languages I can't read or write. Help in improving support for additional languages would be very much appreciated.
 
@@ -70,7 +70,7 @@ The first alternate character gets drawn as a hint on the key if that's configur
 
 Note that most of the current layout definition files repeat the main and shift characters as the first two alt characters, this is no longer needed in current versions since it now does this automatically based on a config option. Redundant characters get removed automatically when initializing the layout, including removing digits from alternates for 5-row layouts which have a separate number row.
 
-For letters, you can use `@string/alternates_for_X` to refer to predefined lists from `values/donottranslate-altchars.xml`. Do *NOT* add additional entries in the localized ~~`values-ZZ/donottranslate-altchars.xml`~~ file, it's only legal to override existing values from the main file. If there's no current value, please add alternates directly for each key.
+For letters, you can use `@string/alternates_for_X` to refer to predefined lists from `values/donottranslate-altchars.xml`. Do **NOT** add additional entries in the localized ~~`values-ZZ/donottranslate-altchars.xml`~~ file, it's only legal to override existing values from the main file. If there's no current value, please add alternates directly for each key.
 
 Use backslash escapes and XML entities as follows:
 ```
@@ -94,6 +94,6 @@ You can add dead keys intended for accents or other diacritics by using Unicode 
     <string name="key_ac10_alt">&#x313;</string>
 ```
 
-See http://unicode.org/charts/PDF/U0300.pdf for a list. Note that the system's fonts and glyph composition engine may not support all desired combinations, the combination may result in square placeholders instead of accented characters.
+See https://unicode.org/charts/PDF/U0300.pdf for a list. Note that the system's fonts and glyph composition engine may not support all desired combinations, the combination may result in square placeholders instead of accented characters.
 
 By default, the dead keys modify the **following** character. If the appropriate behavior would be to modify the **previous** character instead, this would need to be listed as an exception in the code, see for example revision 06a7a2378fd9 for Thai.
