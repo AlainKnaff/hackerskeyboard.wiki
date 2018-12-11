@@ -1,6 +1,6 @@
 # Adding new keyboard layouts #
 
-_**Warning:** The old issue #13 discusses plans to replace the current keyboard layout files with a new system. At this point I think this change is unlikely to happen, and if it did there would need to be an automated migration path to the new system. So for now the XML files are still the official way to add or modify layouts._
+_**Warning:** The old [issue #13](https://github.com/klausw/hackerskeyboard/issues/13) discusses plans to replace the current keyboard layout files with a new system. At this point I think this change is unlikely to happen, and if it did there would need to be an automated migration path to the new system. So for now the XML files are still the official way to add or modify layouts._
 
 It's very difficult for me to create and test keyboard layouts for languages I can't read or write. Help in improving support for additional languages would be very much appreciated.
 
