@@ -70,7 +70,7 @@ The first alternate character gets drawn as a hint on the key if that's configur
 
 Note that most of the current layout definition files repeat the main and shift characters as the first two alt characters, this is no longer needed in current versions since it now does this automatically based on a config option. Redundant characters get removed automatically when initializing the layout, including removing digits from alternates for 5-row layouts which have a separate number row.
 
-For letters, you can use @string/alternates\_for\_X to refer to predefined lists from values/donottranslate-altchars.xml or your localized values-ZZ/donottranslate-altchars.xml as appropriate. This is optional, if it's a non-Latin layout it's easier to just include the alternates directly for each key.
+For letters, you can use `@string/alternates_for_X` to refer to predefined lists from `values/donottranslate-altchars.xml`. Do *NOT* add additional entries in the localized ~~`values-ZZ/donottranslate-altchars.xml`~~ file, it's only legal to override existing values from the main file. If there's no current value, please add alternates directly for each key.
 
 Use backslash escapes and XML entities as follows:
 ```
