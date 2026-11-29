@@ -6,14 +6,14 @@ Please see the FrequentlyAskedQuestions page for additional details, including h
 
 _Hacker's Keyboard_ provides a new Android input method. It is disabled by default, and for security reasons Android doesn't allow programs to change input method settings. It will display a help screen when you first install it, please follow the following steps to activate it:
 
-  1. Add the keyboard to the system's input method list:
-    1. Open the system input settings configuration by pressing the **Configure input methods** button
-    1. Find _Hacker's Keyboard_ in the input method list, tap the checkmark to switch it on.
-    1. Acknowledge the warning shown by the system. The system always shows this message when enabling a third-party input method, see FrequentlyAskedQuestions.
-    1. Press the _Back_ button to return to the previous screen
-  1. Choose the currently active input method:
-    1. Press the **Set current input method** button.
-    1. Select <i>Hacker's Keyboard</i> from the list.
+1. Add the keyboard to the system's input method list:
+   1. Open the system input settings configuration by pressing the **Configure input methods** button
+   1. Find _Hacker's Keyboard_ in the input method list, tap the checkmark to switch it on.
+   1. Acknowledge the warning shown by the system. The system always shows this message when enabling a third-party input method, see FrequentlyAskedQuestions.
+   1. Press the _Back_ button to return to the previous screen
+1. Choose the currently active input method:
+   1. Press the **Set current input method** button.
+   1. Select <i>Hacker's Keyboard</i> from the list.
 
 ## Keyboard layout ##
 
