@@ -8,15 +8,15 @@ This warning is a general Android system security feature that alerts users when
 
 A keyboard knows which keys you are currently typing (that's part of its job description), and a malicious application could abuse that, especially if it were to ask for Internet access permission.
 
-The source code for this project is available at the [Source](../..) link above, you are welcome to review it and/or build your own binary.
+The source code for this project is available at the [Source](..) link above, you are welcome to review it and/or build your own binary.
 
 In case you're curious about the technical details related to showing this security warning, see the Android OS source code, specifically _ime\_security\_warning_ in the official Android source [LanguageSettings.java](https://android.googlesource.com/platform/packages/apps/Settings/+/935b504a05f328cf90db3415b82ff4a7f51e628f/src/com/android/settings/LanguageSettings.java) and [message catalog](https://android.googlesource.com/platform/packages/apps/Settings/+/935b504a05f328cf90db3415b82ff4a7f51e628f/res/values/strings.xml).
 
 ## Where's the source code? ##
 
-Source is available [here](../../blob/master/)
+Source is available [here](../blob/master/)
 
-See [BuildingFromSource](../BuildingFromSource) for instructions how to build it yourself.
+See [BuildingFromSource](BuildingFromSource) for instructions how to build it yourself.
 
 # General questions #
 
@@ -83,7 +83,7 @@ I'm planning to add support for an AltGr key in a future version.
 
 The Circle key to the left of the arrow keys corresponds to pushing a trackball to make a menu selection, or pressing the middle of a directional keypad. The corresponding Android keycode is DPAD\_CENTER. This is usually equivalent to pressing RETURN, but some applications treat it differently. For example, when navigating a dropdown suggestion list such as the browser's address bar, you can use it to copy the current selection for further editing instead of immediately selecting it.
 
-As a secondary function, you can long-press the Circle key to activate a "compose" function, for example Compose (long-press Circle) followed by the "o" and "c" keys generates the "©" Copyright symbol. See the [source file](../../blob/master/app/src/main/java/org/pocketworkstation/pckeyboard/ComposeSequence.java) for the list of supported combinations.
+As a secondary function, you can long-press the Circle key to activate a "compose" function, for example Compose (long-press Circle) followed by the "o" and "c" keys generates the "©" Copyright symbol. See the [source file](../blob/master/app/src/main/java/org/pocketworkstation/pckeyboard/ComposeSequence.java) for the list of supported combinations.
 
 # Bugs and known issues #
 
