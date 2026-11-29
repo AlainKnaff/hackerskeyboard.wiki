@@ -8,15 +8,15 @@ This warning is a general Android system security feature that alerts users when
 
 A keyboard knows which keys you are currently typing (that's part of its job description), and a malicious application could abuse that, especially if it were to ask for Internet access permission.
 
-The source code for this project is available at the [Source](https://github.com/klausw/hackerskeyboard/) link above, you are welcome to review it and/or build your own binary.
+The source code for this project is available at the [Source](../..) link above, you are welcome to review it and/or build your own binary.
 
 In case you're curious about the technical details related to showing this security warning, see the Android OS source code, specifically _ime\_security\_warning_ in the official Android source [LanguageSettings.java](https://android.googlesource.com/platform/packages/apps/Settings/+/935b504a05f328cf90db3415b82ff4a7f51e628f/src/com/android/settings/LanguageSettings.java) and [message catalog](https://android.googlesource.com/platform/packages/apps/Settings/+/935b504a05f328cf90db3415b82ff4a7f51e628f/res/values/strings.xml).
 
 ## Where's the source code? ##
 
-See "Source" link above: https://github.com/klausw/hackerskeyboard/blob/master/
+Source is available [here](../../blob/master/)
 
-See BuildingFromSource for instructions how to build it yourself.
+See [BuildingFromSource](../BuildingFromSource) for instructions how to build it yourself.
 
 # General questions #
 
@@ -83,7 +83,7 @@ I'm planning to add support for an AltGr key in a future version.
 
 The Circle key to the left of the arrow keys corresponds to pushing a trackball to make a menu selection, or pressing the middle of a directional keypad. The corresponding Android keycode is DPAD\_CENTER. This is usually equivalent to pressing RETURN, but some applications treat it differently. For example, when navigating a dropdown suggestion list such as the browser's address bar, you can use it to copy the current selection for further editing instead of immediately selecting it.
 
-As a secondary function, you can long-press the Circle key to activate a "compose" function, for example Compose (long-press Circle) followed by the "o" and "c" keys generates the "©" Copyright symbol. See the [source file](https://github.com/klausw/hackerskeyboard/blob/master/java/src/org/pocketworkstation/pckeyboard/ComposeSequence.java) for the list of supported combinations.
+As a secondary function, you can long-press the Circle key to activate a "compose" function, for example Compose (long-press Circle) followed by the "o" and "c" keys generates the "©" Copyright symbol. See the [source file](../../blob/master/app/src/main/java/org/pocketworkstation/pckeyboard/ComposeSequence.java) for the list of supported combinations.
 
 # Bugs and known issues #
 
@@ -125,7 +125,7 @@ Recent Android versions (starting from Honeycomb / 3.0) do include support for t
 
 Support for the extra keys varies by application. The keyboard just sends key events, and the application receiving the key events is responsible for acting on them, and typically applications ignore unknown or unexpected key events, or (in unfortunate cases) misinterpret the keystrokes to launch menu shortcuts or similar.
 
-If possible, try attaching a USB or Bluetooth keyboard to your Android device to see if the corresponding keys work with a real hardware keyboard. If that also doesn't work, it'll most likely require a change to the application before a soft keyboard such as this one can support them. If it works with a real keyboard but not with the Hacker's Keyboard application, please [file a bug](https://github.com/klausw/hackerskeyboard/issues).
+If possible, try attaching a USB or Bluetooth keyboard to your Android device to see if the corresponding keys work with a real hardware keyboard. If that also doesn't work, it'll most likely require a change to the application before a soft keyboard such as this one can support them. If it works with a real keyboard but not with the Hacker's Keyboard application, please [file a bug](../../issues).
 
 Developers: see KeyboardSupportInApplications for more information.
 
@@ -133,10 +133,10 @@ Developers: see KeyboardSupportInApplications for more information.
 
 You can send a crash report through the Android crash reporting tool, this will give me some basic anonymized data about the crash location and an indication how often a problem occurs, but isn't always sufficient to figure out what's going on. If possible, please include details how to reproduce it, and information about your phone and Android version, those aren't included in the automatic report. If you want me to respond, please make sure to include your email address in the text.
 
-It's easiest for me to handle if you [file a bug](https://github.com/klausw/hackerskeyboard/issues), that helps avoid losing track of things and lets me easily send progress updates. You can also just send me email if you don't want to use the issue tracker.
+It's easiest for me to handle if you [file a bug](../../issues), that helps avoid losing track of things and lets me easily send progress updates. You can also just send me email if you don't want to use the issue tracker.
 
 For crashes and similar issues, I'll most likely need system log information to figure out what's going on if I can't reproduce the bug.
-See HowToAccessSystemLogData for more information how to get this data from your phone.
+See [HowToAccessSystemLogData](../../HowToAccessSystemLogData) for more information how to get this data from your phone.
 
 # Feature requests #
 
@@ -148,7 +148,7 @@ I do not intend to support this. It would be a huge change since the Google Keyb
 
 Also, Hacker's Keyboard currently supports swipe gestures to trigger actions, and this would conflict with using gestures to write words.
 
-Personally, I switch between keyboards fairly frequently, using the standard Android keyboard for plain text entry and Hacker's Keyboard for more complex input.
+It is easy to switch between keyboards using the "world globe" icon at the lower right. That way, you may use the standard Android keyboard for plain text entry and Hacker's Keyboard for more complex input.
 
 ## Can I use a different keyboard app (input method) in portrait mode? ##
 
@@ -162,7 +162,7 @@ Some users have reported success using the application "[Keyboard Manager](https
 
 ## Can you add support for _Chinese/Japanese/Korean/(other specific language)_ layouts? ##
 
-The current code is strongly oriented to alphabetic languages and is based on a fairly simple mapping from keypresses to output characters. Ideographic languages with complex input methods would need very different approaches, and I do not plan to support Chinese/Japanese/Korean and similar languages due to their complexity and lack of language knowledge on my part. Note that you can easily keep multiple keyboards installed and manually switch between them, for example using Hacker's Keyboard just for SSH while using the system keyboard for other applications.
+The current code is strongly oriented to alphabetic languages and is based on a fairly simple mapping from key presses to output characters. Ideographic languages with complex input methods would need very different approaches, and I do not plan to support Chinese/Japanese/Korean and similar languages due to their complexity and lack of language knowledge on my part. Note that you can easily keep multiple keyboards installed and manually switch between them, for example using Hacker's Keyboard just for SSH while using the system keyboard for other applications.
 
 For other languages, AddingNewLayouts wiki page has more details.
 
@@ -178,32 +178,8 @@ Try activating the "Use persistent notification" option, then you can activate t
 
 The ConnectBot application disables landscape mode by default on phones. Go to its main menu settings and set "Rotation mode" to "Automatic" to enable it.
 
+Or just use Termux.
+
 ## Android VNC Viewer doesn't recognize the extra keys ##
 
-I've proposed a patch for that project to add support, at this time it has not been applied yet so you'd need to build your own modified VNC viewer binary: http://code.google.com/p/android-vnc-viewer/issues/detail?id=238
-
-# Obsolete questions #
-
-The information in this section is no longer applicable for current versions of the keyboard. I'm temporarily keeping the information in this file so that outside links to this page continue working.
-
-## Why does it ask for "record audio" and "read contacts" permission? ##
-
-Current Play Store releases (>= 1.37) no longer use these permissions.
-
-Obsolete text following:
-> The permissions requested by the application are those needed by the underlying Gingerbread keyboard, see the [AndroidManifest.xml](https://android.googlesource.com/platform/packages/inputmethods/LatinIME/+/979f8690967ff5409fe18f5085858ccdb8e0ccf1/java/AndroidManifest.xml) file from the original AOSP source code.
-
-> It uses the contacts information for completion of names and email addresses, and audio recording for the voice input feature.
-
-> I'm considering making a minimal-permissions version with this code disabled if there's sufficient demand, see https://github.com/klausw/hackerskeyboard/issues/2 for more details.
-
-## Why does it ask for "call log" permission? ##
-
-Current versions (1.37) should no longer be showing this spurious permission request.
-
-Obsolete text following:
-> This is a temporary side effect of a recent change in Android permissions that appears on 4.1 (Jellybean) devices. I'll need to build and publish a new version to fix this, if you want this earlier you can download one of the release candidates from https://github.com/klausw/hackerskeyboard/releases which includes a fix for this.
-
-> The application is not actively asking for the READ\_CALL\_LOG permission. The equivalent rights were granted automatically on older Android versions when asking for READ\_CONTACTS, and recent versions split this up into two separate permissions. To avoid breaking backwards compatibility, apps requesting READ\_CONTACTS are automatically treated as also asking for READ\_CALL\_LOG unless they explicitly declare that they are aware of this distinction by setting the API level. I'll need to rebuild it with a current SDK to remove this permission, thanks for pointing that out.
-
-> More info here: http://developer.android.com/reference/android/Manifest.permission.html#READ_CALL_LOG, note that the permission was added for API level 16 (Android 4.1 Jelly Bean), and the current build isn't yet targeting that level.
+Klaus proposed a patch for that project to add support, at this time it has not been applied yet so you'd need to build your own modified VNC viewer binary: http://code.google.com/p/android-vnc-viewer/issues/detail?id=238
