@@ -53,6 +53,8 @@ In addition to the standard Gingerbread configuration options, Hacker's Keyboard
 
 ## Credits and Acknowledgements ##
 
+Forked from origin Hacker's keyboard package by Klaus Weidner: https://github.com/klausw/hackerskeyboard
+
 Based on the LatinIME package from the Gingerbread AOSP distribution: http://android.git.kernel.org/?p=platform/packages/inputmethods/LatinIME.git
 
 Includes the Cyanogen "en" dictionary as distributed under the Apache 2.0 licence here: https://gist.github.com/CyanogenMod/android_vendor_cyanogen/tree/gingerbread/overlay/common/packages/inputmethods/LatinIME/java/res
