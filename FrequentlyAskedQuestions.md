@@ -64,11 +64,9 @@ For the future, I do plan to add support for a dedicated "close keyboard" key, b
 
 ## Where can I get a completion dictionary for my language? ##
 
-Several languages are available as add-on dictionary packages on the Play Store: https://play.google.com/store/apps/developer?id=Klaus+Weidner
+Hacker's Keyboard is able to use dictionaries from AnySoftKeyboard language packs, including [Arabic](https://play.google.com/store/apps/details?id=com.anysoftkeyboard.languagepack.arabic) and [Greek](https://play.google.com/store/apps/details?id=com.anysoftkeyboard.languagepack.greek): https://play.google.com/store/search?q=anysoftkeyboard+language&c=apps . Or on Github: https://anysoftkeyboard.github.io/languages/
 
-Additional dictionary packages are on the project download page: https://code.google.com/p/hackerskeyboard/downloads/list?q=label%3ADictionary
-
-Hacker's Keyboard is also able to use dictionaries from AnySoftKeyboard language packs, including [Arabic](https://play.google.com/store/apps/details?id=com.anysoftkeyboard.languagepack.arabic) and [Greek](https://play.google.com/store/apps/details?id=com.anysoftkeyboard.languagepack.greek): https://play.google.com/store/search?q=anysoftkeyboard+language&c=apps
+An English dictionary is available at https://apkpure.com/english-for-anysoftkeyboard/com.anysoftkeyboard.languagepack.mirfatif.english
 
 The dictionary should be available for use immediately after installing the package. The "Input language selection" setting menu shows "Dictionary available" for each languages where it found a usable dictionary.
 
