@@ -3,7 +3,7 @@
 This page summarizes the changes between the Hacker's Keyboard releases on the Play Store.
 
 Code-level change descriptions are available in the
-[GitHub commit history](https://github.com/klausw/hackerskeyboard/commits/master).
+[GitHub commit history](../commits/main).
 
 If you notice problems or regressions in a Play Store release, please contact me directly by email or file a bug. I don't get notified for problems reported in Play Store reviews, and I can't contact the comment author or respond to them, which is especially frustrating for cases where a simple configuration change would fix things.
 
