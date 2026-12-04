@@ -87,7 +87,7 @@ On the "compact" layout (portrait mode), ESC is on the long-press pop-up mini ke
 
 The Circle key to the left of the arrow keys corresponds to pushing a trackball to make a menu selection, or pressing the middle of a directional keypad. The corresponding Android keycode is DPAD\_CENTER. This is usually equivalent to pressing RETURN, but some applications treat it differently. For example, when navigating a dropdown suggestion list such as the browser's address bar, you can use it to copy the current selection for further editing instead of immediately selecting it.
 
-As a secondary function, you can long-press the Circle key to activate a "compose" function, for example Compose (long-press Circle) followed by the "o" and "c" keys generates the "©" Copyright symbol. See the [source file](../blob/master/app/src/main/java/org/pocketworkstation/pckeyboard/ComposeSequence.java) for the list of supported combinations.
+As a secondary function, you can long-press the Circle key to activate a "compose" function, for example Compose (long-press Circle) followed by the "o" and "c" keys generates the "©" Copyright symbol. See the [source file](../blob/master/app/src/main/java/org/pocketworkstation/pckeyboard/ComposeSequence.java) for the list of supported combinations. This secondary function only works where the Circle key is directly accessible, rather than on the mini-keyboard after long-pressing another key. In those cases, a dedicated compose key (⎄) is provided right next to it.
 
 # Bugs and known issues #
 
