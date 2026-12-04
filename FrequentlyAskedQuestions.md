@@ -77,6 +77,12 @@ Many non-English layouts have more than two characters assigned to each key, typ
 
 I'm planning to add support for an AltGr key in a future version.
 
+## Where is the "ESC" key? ##
+
+On the full 5 row keyboard  (landscape mode), ESC is at the lower left edge.
+
+On the "compact" layout (portrait mode), ESC is on the long-press pop-up mini keyboard of the TAB (⇥) key.
+
 ## What does the Circle key do? ##
 
 The Circle key to the left of the arrow keys corresponds to pushing a trackball to make a menu selection, or pressing the middle of a directional keypad. The corresponding Android keycode is DPAD\_CENTER. This is usually equivalent to pressing RETURN, but some applications treat it differently. For example, when navigating a dropdown suggestion list such as the browser's address bar, you can use it to copy the current selection for further editing instead of immediately selecting it.
